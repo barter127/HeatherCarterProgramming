@@ -8428,3 +8428,51 @@
 			#wrapper.divided > .invert:first-child {
 				box-shadow: none !important;
 			}
+
+
+		.skills-grid {
+			display: grid;
+			grid-template-columns: repeat(4, 1fr);
+			gap: 3rem;
+			max-width: 800px;
+			margin: 3rem auto 0;
+			padding: 0 2rem;
+			justify-items: center;
+			align-items: center;
+		}
+
+			.skills-grid .image {
+				display: flex;
+				justify-content: center;
+				align-items: center;
+				width: 100%;
+				max-width: 110px;
+				height: 110px;
+			}
+
+				.skills-grid .image img {
+					width: 80px;
+					height: 80px;
+					object-fit: contain;
+				}
+
+		/* Tablet */
+		@media screen and (max-width: 736px) {
+			.skills-grid {
+				grid-template-columns: repeat(3, 1fr);
+				gap: 2rem;
+			}
+		}
+
+		/* Mobile */
+		@media screen and (max-width: 480px) {
+			.skills-grid {
+				grid-template-columns: repeat(2, 1fr);
+				gap: 1.5rem;
+			}
+
+				.skills-grid .image img {
+					width: 65px;
+					height: 65px;
+				}
+		}
